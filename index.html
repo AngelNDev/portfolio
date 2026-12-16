@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full Stack Developer — Portfolio</title>
+<meta name="description" content="Full stack developer building fast, accessible products end to end — TypeScript, React, Node and everything in between.">
+<meta name="theme-color" content="#0B0C0E">
+<meta property="og:title" content="Full Stack Developer — Portfolio">
+<meta property="og:description" content="Design and engineering, end to end.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23DFFF4F'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-size='30' font-weight='900' text-anchor='middle' fill='%230B0C0E'%3EFS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,300..700;1,300..600&family=JetBrains+Mono:wght@400;500&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript>
+  <style>
+    .loader,.cursor{display:none!important}
+    [data-reveal]{opacity:1!important;transform:none!important}
+  </style>
+</noscript>
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__mark">FS<span>.</span></div>
+  <div class="loader__bar"><i></i></div>
+  <p class="loader__label mono">Loading portfolio — 2026</p>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ CURSOR ============ -->
+<div class="cursor" aria-hidden="true">
+  <span class="cursor__dot"></span>
+  <span class="cursor__ring"><em>View</em></span>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Back to top">
+    <img class="brand__pic" src="assets/img/brand_pic.png" alt="Brand profile icon">
+    <span class="brand__text">full<span class="brand__dash">—</span>stack<span class="brand__dot">.</span></span>
+  </a>
+
+  <div class="topbar__meta">
+    <p>Full Stack Developer<br>Design &amp; engineering, end to end</p>
+  </div>
+
+  <div class="topbar__meta topbar__meta--right">
+    <a href="mailto:hello@yourname.dev">hello@yourname.dev</a><br>
+    <span class="status"><i></i>Available for work — 2027</span>
+  </div>
+
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ MENU ============ -->
+<div class="menu" id="menu" aria-hidden="true" inert>
+  <div class="menu__grain" aria-hidden="true"></div>
+  <div class="menu__inner">
+    <nav class="menu__nav" aria-label="Primary">
+      <a class="menu__link" href="#home"><span class="mono">01</span><span class="menu__word">Home</span></a>
+      <a class="menu__link" href="#about"><span class="mono">02</span><span class="menu__word">About</span></a>
+      <a class="menu__link" href="#work"><span class="mono">03</span><span class="menu__word">Work</span></a>
+      <a class="menu__link" href="#services"><span class="mono">04</span><span class="menu__word">Services</span></a>
+      <a class="menu__link" href="#more"><span class="mono">05</span><span class="menu__word">More</span></a>
+      <a class="menu__link" href="#contact"><span class="mono">06</span><span class="menu__word">Contact</span></a>
+    </nav>
+
+    <aside class="menu__aside">
+      <div class="menu__block">
+        <span class="mono">Say hello</span>
+        <a href="mailto:hello@yourname.dev">hello@yourname.dev</a>
+        <a href="tel:+910000000000">+91 00000 00000</a>
+      </div>
+      <div class="menu__block">
+        <span class="mono">Elsewhere</span>
+        <a href="https://github.com/yourname" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://x.com/yourname" target="_blank" rel="noopener">X / Twitter ↗</a>
+      </div>
+      <div class="menu__block">
+        <span class="mono">Based in</span>
+        <p>India — working worldwide</p>
+        <p class="mono menu__time" data-time>—</p>
+      </div>
+    </aside>
+  </div>
+  <div class="menu__foot mono">
+    <span>Portfolio — Vol. 01</span>
+    <span>EST. 2021</span>
+  </div>
+</div>
+
+<!-- ============ RIGHT RAIL ============ -->
+<aside class="rail" aria-label="Social links">
+  <a href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a>
+  <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://x.com/yourname" target="_blank" rel="noopener">X</a>
+  <a href="mailto:hello@yourname.dev">Email</a>
+</aside>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="hero__top mono">
+      <span>Portfolio — Vol. 01</span>
+      <span>Full stack / Product engineering</span>
+      <span>EST. 2021</span>
+    </div>
+
+    <div class="hero__main">
+      <div class="hero__copy">
+        <p class="hero__eyebrow mono" data-reveal>
+          <span class="hero__eyebrow-line"></span>
+          <span>Full Stack Developer</span>
+        </p>
+
+        <h1 class="hero__title" aria-label="Full Stack Developer">
+          <span class="hero__row" data-parallax="0.05">Full Stack</span>
+          <span class="hero__row hero__row--outline" data-parallax="0.09">Developer</span>
+          <span class="hero__script" aria-hidden="true">end to end</span>
+        </h1>
+
+        <div class="hero__lede" data-reveal style="--d:1">
+          <p>I design and build fast, accessible products across the stack — from the first database schema to the last pixel. Currently shipping with TypeScript, React and Node.</p>
+          <div class="hero__actions">
+            <a class="pill" href="#work">See the work <span>→</span></a>
+            <a class="hero__email mono" href="mailto:hello@yourname.dev">hello@yourname.dev</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="portrait portrait--hero" data-reveal style="--d:2">
+        <div class="portrait__frame">
+          <span class="portrait__backdrop" aria-hidden="true"></span>
+          <span class="portrait__index mono" aria-hidden="true">01</span>
+          <img src="assets/img/me.jpg" alt="Portrait of the developer"
+               onerror="this.onerror=null;this.src='assets/img/me-placeholder.svg';">
+          <span class="portrait__tag mono">Available for work</span>
+          <div class="portrait__corner portrait__corner--tl" aria-hidden="true"></div>
+          <div class="portrait__corner portrait__corner--br" aria-hidden="true"></div>
+        </div>
+        <figcaption class="portrait__caption">
+          <span class="mono">Based in India</span>
+          <span class="mono portrait__caption-line">Full stack / Product engineering</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="hero__bottom">
+      <div class="hero__meta" data-reveal style="--d:3">
+        <p class="mono">Based in India<br>Working worldwide</p>
+        <p class="mono">Open for freelance<br>&amp; full-time roles</p>
+        <a class="scroll-cue mono" href="#about">Scroll to explore <span>↓</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>TypeScript <i>✳</i> React <i>✳</i> Next.js <i>✳</i> Node.js <i>✳</i> PostgreSQL <i>✳</i> GraphQL <i>✳</i> AWS <i>✳</i> Docker <i>✳</i></span>
+      <span>TypeScript <i>✳</i> React <i>✳</i> Next.js <i>✳</i> Node.js <i>✳</i> PostgreSQL <i>✳</i> GraphQL <i>✳</i> AWS <i>✳</i> Docker <i>✳</i></span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section" id="about">
+    <div class="section-head" data-reveal>
+      <span class="mono">02 — About</span>
+      <span class="mono">The short version</span>
+    </div>
+
+    <div class="about__grid">
+      <p class="about__statement" data-reveal>
+        I’m a full-stack developer who cares about the <em>whole thing</em> — the data model, the API, the interface, and the millisecond it takes to load. I work with founders and small teams to turn rough ideas into <em>products people actually use.</em>
+      </p>
+
+      <div class="about__aside" data-reveal style="--d:1">
+        <p class="mono">Currently</p>
+        <p>Building with Next.js, TypeScript and Postgres. Open to product work, long-term collaborations and the occasional impossible deadline.</p>
+        <a class="pill pill--ghost" href="#services">What I do <span>→</span></a>
+      </div>
+    </div>
+
+    <div class="stats" data-reveal>
+      <div class="stat"><b><span data-count="5">0</span><sup>+</sup></b><span class="mono">Years shipping</span></div>
+      <div class="stat"><b><span data-count="32">0</span><sup>+</sup></b><span class="mono">Projects launched</span></div>
+      <div class="stat"><b><span data-count="14">0</span></b><span class="mono">Happy clients</span></div>
+      <div class="stat"><b><span data-count="99">0</span><sup>%</sup></b><span class="mono">Lighthouse, usually</span></div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work section" id="work">
+    <div class="section-head" data-reveal>
+      <span class="mono">03 — Selected work</span>
+      <span class="mono">2024 — 2026 / 04 projects</span>
+    </div>
+
+    <div class="work__grid">
+
+      <!-- Project 01 -->
+      <a class="project" href="#contact" data-cursor="view" data-reveal>
+        <div class="project__media mock--ledger">
+          <div class="mock">
+            <div class="win">
+              <div class="win__bar">
+                <span class="win__dots"><i></i><i></i><i></i></span>
+                <span class="win__url">ledgerly.app/overview</span>
+              </div>
+              <div class="win__body">
+                <aside class="win__side">
+                  <span class="side__logo">L</span>
+                  <span class="side__item is-on"></span>
+                  <span class="side__item"></span>
+                  <span class="side__item"></span>
+                  <span class="side__item"></span>
+                </aside>
+                <div class="win__main">
+                  <div class="tiles">
+                    <div class="tile"><span>MRR</span><b>$48.2k</b><i>+12.4%</i></div>
+                    <div class="tile"><span>Runway</span><b>19 mo</b><i>+2.1</i></div>
+                    <div class="tile"><span>Burn</span><b>$6.4k</b><i class="down">−8.2%</i></div>
+                  </div>
+                  <div class="chart">
+                    <div class="chart__bars">
+                      <i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:44%"></i>
+                      <i style="--h:68%"></i><i style="--h:58%"></i><i style="--h:82%"></i>
+                      <i style="--h:72%"></i><i style="--h:96%"></i>
+                    </div>
+                    <div class="chart__axis"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="view-badge">View <span>↗</span></span>
+        </div>
+        <div class="project__meta">
+          <div class="project__row">
+            <span class="mono">01 / SaaS</span>
+            <span class="mono">2026</span>
+          </div>
+          <h3>Ledgerly</h3>
+          <p>A finance dashboard that makes runway feel a little less scary.</p>
+          <div class="project__tags mono"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
+        </div>
+      </a>
+
+      <!-- Project 02 -->
+      <a class="project" href="#contact" data-cursor="view" data-reveal style="--d:1">
+        <div class="project__media mock--atlas">
+          <div class="mock">
+            <div class="phone">
+              <span class="phone__notch"></span>
+              <div class="phone__screen">
+                <div class="atlas__sky"></div>
+                <svg class="atlas__route" viewBox="0 0 300 600" aria-hidden="true">
+                  <path d="M40 520 C 90 470, 60 420, 120 380 S 220 330, 200 270 S 130 210, 170 160 S 250 110, 235 60"
+                        fill="none" stroke="#DFFF4F" stroke-width="2.5" stroke-dasharray="7 9" stroke-linecap="round"/>
+                  <circle cx="40" cy="520" r="6" fill="#DFFF4F"/>
+                  <circle cx="235" cy="60" r="6" fill="none" stroke="#DFFF4F" stroke-width="2.5"/>
+                </svg>
+                <div class="atlas__top mono"><span>ATLAS</span><span>● REC</span></div>
+                <div class="atlas__card">
+                  <span class="mono">Day 12 / 21</span>
+                  <b>Annapurna Base Camp</b>
+                  <span class="mono">4,130 m — 6h 20m</span>
+                </div>
+                <div class="atlas__bar"><i></i></div>
+              </div>
+            </div>
+          </div>
+          <span class="view-badge">View <span>↗</span></span>
+        </div>
+        <div class="project__meta">
+          <div class="project__row">
+            <span class="mono">02 / Mobile</span>
+            <span class="mono">2025</span>
+          </div>
+          <h3>Atlas</h3>
+          <p>An offline-first travel journal for people who go too far.</p>
+          <div class="project__tags mono"><span>React Native</span><span>Expo</span><span>SQLite</span></div>
+        </div>
+      </a>
+
+      <!-- Project 03 -->
+      <a class="project" href="#contact" data-cursor="view" data-reveal>
+        <div class="project__media mock--pulse">
+          <div class="mock">
+            <div class="win win--ink">
+              <div class="win__bar">
+                <span class="win__dots"><i></i><i></i><i></i></span>
+                <span class="win__url">pulse.live/s/8f2a</span>
+                <span class="win__live"><i></i>1,284 live</span>
+              </div>
+              <div class="poll">
+                <span class="mono">Live poll / Product</span>
+                <h4>Should we ship on a Friday?</h4>
+                <div class="poll__row"><span>Yes, obviously</span><b>72%</b><i style="--w:72%"></i></div>
+                <div class="poll__row"><span>Absolutely not</span><b>21%</b><i style="--w:21%"></i></div>
+                <div class="poll__row"><span>What is a Friday</span><b>7%</b><i style="--w:7%"></i></div>
+              </div>
+            </div>
+          </div>
+          <span class="view-badge">View <span>↗</span></span>
+        </div>
+        <div class="project__meta">
+          <div class="project__row">
+            <span class="mono">03 / Realtime</span>
+            <span class="mono">2025</span>
+          </div>
+          <h3>Pulse</h3>
+          <p>Realtime polls with ten thousand concurrent voters and zero drama.</p>
+          <div class="project__tags mono"><span>Node</span><span>WebSockets</span><span>Redis</span></div>
+        </div>
+      </a>
+
+      <!-- Project 04 -->
+      <a class="project" href="#contact" data-cursor="view" data-reveal style="--d:1">
+        <div class="project__media mock--forge">
+          <div class="mock">
+            <div class="term">
+              <div class="term__bar">
+                <span class="win__dots"><i></i><i></i><i></i></span>
+                <span class="mono">forge — zsh</span>
+              </div>
+              <pre class="term__code"><span class="c-dim">$</span> forge deploy <span class="c-dim">--prod</span>
+<span class="c-acid">✔</span> build .......... <span class="c-dim">3.2s</span>
+<span class="c-acid">✔</span> tests .......... <span class="c-dim">128 passed</span>
+<span class="c-acid">✔</span> image .......... <span class="c-dim">14.6 MB</span>
+<span class="c-acid">✔</span> edge .......... <span class="c-dim">18 regions</span>
+<span class="c-paper">➜ live at forge.dev</span> <span class="c-cursor"></span></pre>
+            </div>
+          </div>
+          <span class="view-badge">View <span>↗</span></span>
+        </div>
+        <div class="project__meta">
+          <div class="project__row">
+            <span class="mono">04 / Developer tool</span>
+            <span class="mono">2024</span>
+          </div>
+          <h3>Forge</h3>
+          <p>A CLI that turns a repository into a deployment in under a minute.</p>
+          <div class="project__tags mono"><span>Go</span><span>Docker</span><span>AWS</span></div>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="work__more" data-reveal>
+      <a class="pill" href="https://github.com/yourname" target="_blank" rel="noopener">More on GitHub <span>↗</span></a>
+      <span class="mono">Case studies available on request</span>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="services">
+    <div class="section-head" data-reveal>
+      <span class="mono">04 — What I do</span>
+      <span class="mono">Strategy → ship</span>
+    </div>
+
+    <p class="services__flow" data-reveal>
+      <span class="svc" data-cursor="link">Frontend engineering<sup>01</sup></span><span class="sep">/</span>
+      <span class="svc" data-cursor="link">Backend &amp; APIs<sup>02</sup></span><span class="sep">/</span>
+      <span class="svc" data-cursor="link">Design systems<sup>03</sup></span><span class="sep">/</span>
+      <span class="svc" data-cursor="link">Performance<sup>04</sup></span><span class="sep">/</span>
+      <span class="svc" data-cursor="link">DevOps &amp; infra<sup>05</sup></span><span class="sep">/</span>
+      <span class="svc" data-cursor="link">Product strategy<sup>06</sup></span>
+    </p>
+
+    <div class="services__foot" data-reveal>
+      <p>One person, the whole stack. Fewer handoffs, fewer excuses, faster shipping — with the same care for the database as for the hover state.</p>
+      <a class="pill pill--ghost" href="#contact">Start a project <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- ============ TOOLKIT ============ -->
+  <section class="stack section" id="stack">
+    <div class="section-head" data-reveal>
+      <span class="mono">05 — Toolkit</span>
+      <span class="mono">Tools I reach for</span>
+    </div>
+
+    <div class="stack__grid">
+      <div class="stack__col" data-reveal>
+        <h3 class="mono">Frontend</h3>
+        <ul>
+          <li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Framer Motion</li><li>Three.js</li>
+        </ul>
+      </div>
+      <div class="stack__col" data-reveal style="--d:1">
+        <h3 class="mono">Backend</h3>
+        <ul>
+          <li>Node.js</li><li>Go</li><li>Python</li><li>Fastify</li><li>tRPC</li><li>GraphQL</li>
+        </ul>
+      </div>
+      <div class="stack__col" data-reveal style="--d:2">
+        <h3 class="mono">Data</h3>
+        <ul>
+          <li>PostgreSQL</li><li>Redis</li><li>MongoDB</li><li>Prisma</li><li>Drizzle</li><li>Supabase</li>
+        </ul>
+      </div>
+      <div class="stack__col" data-reveal style="--d:3">
+        <h3 class="mono">Platform</h3>
+        <ul>
+          <li>AWS</li><li>Vercel</li><li>Docker</li><li>GitHub Actions</li><li>Cloudflare</li><li>Sentry</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MORE / BEYOND THE CODE ============ -->
+  <section class="more section" id="more">
+    <div class="section-head" data-reveal>
+      <span class="mono">06 — More</span>
+      <span class="mono">Beyond the code</span>
+    </div>
+
+    <div class="more__intro">
+      <h2 class="more__title" data-reveal>
+        <span class="more__title-line">More than</span>
+        <span class="more__title-line more__title-line--outline">code.</span>
+        <span class="more__script">the person behind the pixels</span>
+      </h2>
+
+      <div class="more__copy" data-reveal style="--d:1">
+        <p>I care about the craft behind the screen — clean systems, thoughtful details, and products that feel good to use. When I’m not building, I’m usually exploring new tools, sharpening my eye for design, or chasing the next “what if?”.</p>
+        <a class="pill pill--ghost" href="#contact">Let's talk <span>→</span></a>
+      </div>
+    </div>
+
+    <div class="more__grid" data-reveal>
+      <figure class="more__card more__card--photo more__card--a">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="Team collaborating around a laptop in a bright workspace" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('is-fallback');">
+        <div class="more__fallback" aria-hidden="true">
+          <span class="mono">Collaboration</span>
+          <b>Building together</b>
+        </div>
+        <figcaption class="mono">01 / Collaboration</figcaption>
+      </figure>
+
+      <figure class="more__card more__card--photo more__card--b">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="Code on a screen in a dark workspace" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('is-fallback');">
+        <div class="more__fallback" aria-hidden="true">
+          <span class="mono">Craft</span>
+          <b>Clean code</b>
+        </div>
+        <figcaption class="mono">02 / The craft</figcaption>
+      </figure>
+
+      <figure class="more__card more__card--portrait more__card--c">
+        <div class="more__portrait-wrap">
+          <img src="assets/img/me.jpg" alt="Portrait of the developer" loading="lazy" onerror="this.onerror=null;this.src='assets/img/me-placeholder.svg';">
+          <span class="more__portrait-tag mono">That’s me</span>
+        </div>
+        <figcaption class="mono">03 / The person</figcaption>
+      </figure>
+
+      <figure class="more__card more__card--photo more__card--d">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="A clean desk setup with laptop and notebook" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('is-fallback');">
+        <div class="more__fallback" aria-hidden="true">
+          <span class="mono">Workspace</span>
+          <b>Focus mode</b>
+        </div>
+        <figcaption class="mono">04 / Workspace</figcaption>
+      </figure>
+    </div>
+
+    <div class="more__strip" data-reveal>
+      <div class="more__strip-item">
+        <span class="mono">What I value</span>
+        <p>Clarity over noise</p>
+      </div>
+      <div class="more__strip-item">
+        <span class="mono">How I work</span>
+        <p>Thoughtful, end to end</p>
+      </div>
+      <div class="more__strip-item">
+        <span class="mono">What I’m after</span>
+        <p>Work that matters</p>
+      </div>
+      <div class="more__strip-item">
+        <span class="mono">Currently</span>
+        <p>Open to new projects</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section" id="contact">
+    <div class="section-head" data-reveal>
+      <span class="mono">07 — Contact</span>
+      <span class="mono">No forms, just email</span>
+    </div>
+
+    <div class="contact__body">
+      <h2 class="contact__title" data-reveal>
+        Have an idea?
+        <span class="contact__script">let’s build it.</span>
+      </h2>
+
+      <a class="contact__email" href="mailto:hello@yourname.dev" data-reveal style="--d:1">
+        hello@yourname.dev <span>↗</span>
+      </a>
+
+      <div class="contact__grid" data-reveal style="--d:2">
+        <div class="contact__cell">
+          <span class="mono">Call</span>
+          <a href="tel:+910000000000">+91 00000 00000</a>
+        </div>
+        <div class="contact__cell">
+          <span class="mono">Elsewhere</span>
+          <a href="https://github.com/yourname" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/yourname" target="_blank" rel="noopener">X / Twitter</a>
+        </div>
+        <div class="contact__cell">
+          <span class="mono">Based in</span>
+          <p>India — working worldwide</p>
+          <p class="mono" data-time>—</p>
+        </div>
+        <div class="contact__cell">
+          <span class="mono">Availability</span>
+          <p><span class="status"><i></i>Open for work</span></p>
+          <p>Freelance &amp; full-time<br>from Q1 2027</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__wordmark" aria-hidden="true">FULL—STACK</div>
+
+  <div class="footer__cols">
+    <div class="footer__col">
+      <span class="mono">Navigate</span>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#more">More</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer__col">
+      <span class="mono">Social</span>
+      <a href="https://github.com/yourname" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://x.com/yourname" target="_blank" rel="noopener">X ↗</a>
+    </div>
+    <div class="footer__col">
+      <span class="mono">Contact</span>
+      <a href="mailto:hello@yourname.dev">hello@yourname.dev</a>
+      <a href="tel:+910000000000">+91 00000 00000</a>
+    </div>
+    <div class="footer__col">
+      <span class="mono">Local time</span>
+      <p data-time>—</p>
+      <p>India / GMT +5:30</p>
+    </div>
+  </div>
+
+  <div class="footer__bottom mono">
+    <span>© 2026 — Built with too much coffee</span>
+    <span>Design &amp; code, end to end</span>
+    <a href="#home">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
