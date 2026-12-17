@@ -221,4 +221,26 @@
   /* ---------- Year ---------- */
   const yearEl = $('[data-year]');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ---------- 3D tilt card ---------- */
+  const tilt = $('[data-tilt]');
+  if (tilt && !reduceMotion) {
+    const max = 10;
+    const set = (rx, ry, scale) => {
+      tilt.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg) scale(${scale})`;
+    };
+    const onMove = (e) => {
+      const r = tilt.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width;
+      const py = (e.clientY - r.top) / r.height;
+      const ry = (px - 0.5) * max * 2;
+      const rx = (0.5 - py) * max * 2;
+      set(rx.toFixed(2), ry.toFixed(2), 1.02);
+    };
+    const reset = () => set(10, -14, 1);
+    tilt.addEventListener('mousemove', onMove);
+    tilt.addEventListener('mouseleave', reset);
+    tilt.addEventListener('blur', reset);
+    // gentle idle float on touch devices is skipped; keep default angle
+  }
 })();

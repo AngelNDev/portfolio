@@ -68,8 +68,9 @@
       <a class="menu__link" href="#about"><span class="mono">02</span><span class="menu__word">About</span></a>
       <a class="menu__link" href="#work"><span class="mono">03</span><span class="menu__word">Work</span></a>
       <a class="menu__link" href="#services"><span class="mono">04</span><span class="menu__word">Services</span></a>
-      <a class="menu__link" href="#more"><span class="mono">05</span><span class="menu__word">More</span></a>
-      <a class="menu__link" href="#contact"><span class="mono">06</span><span class="menu__word">Contact</span></a>
+      <a class="menu__link" href="#showcase"><span class="mono">05</span><span class="menu__word">Showcase</span></a>
+      <a class="menu__link" href="#more"><span class="mono">06</span><span class="menu__word">More</span></a>
+      <a class="menu__link" href="#contact"><span class="mono">07</span><span class="menu__word">Contact</span></a>
     </nav>
 
     <aside class="menu__aside">
@@ -421,10 +422,96 @@
     </div>
   </section>
 
+  <!-- ============ 3D SHOWCASE ============ -->
+  <section class="showcase section" id="showcase">
+    <div class="section-head" data-reveal>
+      <span class="mono">06 — Showcase</span>
+      <span class="mono">Built with depth</span>
+    </div>
+
+    <div class="showcase__intro" data-reveal>
+      <h2 class="showcase__title">
+        <span class="showcase__line">Ideas,</span>
+        <span class="showcase__line showcase__line--outline">engineered</span>
+        <span class="showcase__line">in 3D<span class="showcase__dot">.</span></span>
+      </h2>
+      <p class="showcase__lede">I like interfaces that feel alive — layered, responsive, and a little bit unexpected. Here’s a taste of the kind of depth I bring to products.</p>
+    </div>
+
+    <div class="showcase__stage" data-reveal>
+      <div class="scene3d" id="scene3d" aria-label="Interactive 3D showcase" data-reveal>
+        <div class="scene3d__floor" aria-hidden="true"></div>
+        <div class="scene3d__orbit" aria-hidden="true">
+          <span class="scene3d__ring"></span>
+          <span class="scene3d__ring scene3d__ring--b"></span>
+        </div>
+
+        <div class="tiltcard" data-tilt>
+          <div class="tiltcard__glow" aria-hidden="true"></div>
+          <div class="tiltcard__chrome">
+            <span class="win__dots"><i></i><i></i><i></i></span>
+            <span class="mono">fullstack.ai / profile</span>
+          </div>
+          <div class="tiltcard__body">
+            <div class="tiltcard__badge mono">Full Stack AI Developer</div>
+            <div class="tiltcard__name">
+              <span class="tiltcard__name-top">Noman</span>
+              <span class="tiltcard__name-sub">building smart products</span>
+            </div>
+            <div class="tiltcard__grid">
+              <div class="tiltcard__chip"><span class="mono">Frontend</span><b>React / Next.js</b></div>
+              <div class="tiltcard__chip"><span class="mono">Backend</span><b>Node / APIs</b></div>
+              <div class="tiltcard__chip"><span class="mono">AI</span><b>LLMs / Agents</b></div>
+              <div class="tiltcard__chip"><span class="mono">Ship</span><b>Cloud / CI-CD</b></div>
+            </div>
+            <div class="tiltcard__footer">
+              <span class="mono">Available for work</span>
+              <span class="tiltcard__pulse"><i></i>live</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="floatcard floatcard--a" data-float>
+          <span class="mono">01</span>
+          <b>UI</b>
+          <small>Pixel-perfect interfaces</small>
+        </div>
+        <div class="floatcard floatcard--b" data-float>
+          <span class="mono">02</span>
+          <b>API</b>
+          <small>Fast, secure backends</small>
+        </div>
+        <div class="floatcard floatcard--c" data-float>
+          <span class="mono">03</span>
+          <b>AI</b>
+          <small>Practical AI features</small>
+        </div>
+      </div>
+
+      <div class="showcase__aside" data-reveal style="--d:1">
+        <div class="showcase__point">
+          <span class="mono">01 / Interactive</span>
+          <h3>Motion with meaning</h3>
+          <p>Micro-interactions and depth that guide attention — not distract from it.</p>
+        </div>
+        <div class="showcase__point">
+          <span class="mono">02 / Performance</span>
+          <h3>Fast by default</h3>
+          <p>3D feel doesn’t have to mean heavy. I use CSS, smart layers, and restraint.</p>
+        </div>
+        <div class="showcase__point">
+          <span class="mono">03 / End to end</span>
+          <h3>Design to deploy</h3>
+          <p>From the UI to the API to CI/CD — I ship the whole thing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ MORE / BEYOND THE CODE ============ -->
   <section class="more section" id="more">
     <div class="section-head" data-reveal>
-      <span class="mono">06 — More</span>
+      <span class="mono">07 — More</span>
       <span class="mono">Beyond the code</span>
     </div>
 
@@ -501,7 +588,7 @@
   <!-- ============ CONTACT ============ -->
   <section class="contact section" id="contact">
     <div class="section-head" data-reveal>
-      <span class="mono">07 — Contact</span>
+      <span class="mono">08 — Contact</span>
       <span class="mono">No forms, just email</span>
     </div>
 
@@ -553,6 +640,7 @@
       <a href="#about">About</a>
       <a href="#work">Work</a>
       <a href="#services">Services</a>
+      <a href="#showcase">Showcase</a>
       <a href="#more">More</a>
       <a href="#contact">Contact</a>
     </div>
