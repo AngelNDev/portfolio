@@ -2549,6 +2549,13 @@ section[id]{ scroll-margin-top:5rem; }
 }
 [data-reveal].is-in{ opacity:1; transform:none; }
 
+/* GSAP takes over reveals only after it has initialised successfully */
+html.gsap-on [data-reveal]{
+  opacity:1;
+  transform:none;
+  transition:none;
+}
+
 /* ---------- 19. Responsive ---------- */
 @media (max-width:1100px){
   .hero__row{ font-size:clamp(4rem,14.6vw,12rem); }

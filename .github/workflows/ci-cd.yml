@@ -30,6 +30,9 @@ jobs:
           test -f index.html
           test -f assets/css/style.css
           test -f assets/js/main.js
+          test -f assets/js/motion.js
+          test -f assets/vendor/gsap.min.js
+          test -f assets/vendor/ScrollTrigger.min.js
           test -f assets/img/me.jpg
           test -f run.bat
           echo "Required files are present."
